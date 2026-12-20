@@ -1,3 +1,0 @@
-Welcome to cComputer Networks Lab.
-This is a TCP file transfer program.
-TCP provides reliable data transmission.
